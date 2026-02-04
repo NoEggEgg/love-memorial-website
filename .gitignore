@@ -1,0 +1,30 @@
+# 忽略临时文件和编辑器配置
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+.DS_Store
+
+# 忽略构建产物（如果有）
+dist/
+build/
+
+# 忽略依赖包（如果使用包管理器）
+node_modules/
+
+# 忽略上级目录的文件
+../*
+
+# 忽略缓存文件
+cache.json
+cache_counter.json
+cache_test.json
+
+# 忽略PHP相关文件
+*.php
+
+# 忽略文本文件
+data/
+*.txt
+*.txt.buffer
